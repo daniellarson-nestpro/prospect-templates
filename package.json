@@ -1,0 +1,7 @@
+{
+  "name": "prospect-templates",
+  "private": true,
+  "type": "module",
+  "scripts": { "validate": "node scripts/validate.mjs" },
+  "dependencies": { "mustache": "^4.2.0" }
+}
