@@ -1,0 +1,30 @@
+{
+  "business_name": "Summit Roofing",
+  "industry": "Roofing",
+  "city": "Minneapolis",
+  "state": "MN",
+  "business_phone": "555-0142",
+  "business_address": "14 Mill St, Minneapolis, MN",
+  "brand_color": "#1E40AF",
+  "google_rating": 4.8,
+  "review_count": 213,
+  "headline": "Minneapolis Roofing Done Right",
+  "subhead": "Fast, insured roof repair and replacement across the Twin Cities.",
+  "about": "Summit Roofing has protected Minneapolis homes for over a decade.",
+  "ctaCopy": "Get a free roof inspection",
+  "meta_title": "Summit Roofing | Minneapolis Roof Repair & Replacement",
+  "meta_description": "Insured roofing in Minneapolis. Free inspections, fast repairs.",
+  "services": [
+    { "name": "Roof repair", "description": "Fast leak and storm-damage repair." },
+    { "name": "Roof replacement", "description": "Full tear-off and reroofing." }
+  ],
+  "serviceBlurbs": [
+    "Stop leaks fast with same-week repair.",
+    "A new roof that lasts decades, installed clean."
+  ],
+  "service_area": ["Minneapolis", "St. Paul", "Edina", "Bloomington"],
+  "top_reviews": [
+    { "author": "Dana R.", "rating": 5, "text": "Fixed our storm damage in two days.", "when": "2 months ago" }
+  ],
+  "hours": { "mon": "8-5", "tue": "8-5", "wed": "8-5", "thu": "8-5", "fri": "8-5" }
+}
