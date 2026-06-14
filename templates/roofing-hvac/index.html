@@ -32,7 +32,7 @@
   <header>
     <div class="wrap">
       <span class="brand-name">{{business_name}}</span>
-      <a class="btn" href="{{#business_phone}}tel:{{business_phone}}{{/business_phone}}{{^business_phone}}#contact{{/business_phone}}">{{ctaCopy}}</a>
+      <a class="btn" href="{{#business_phone}}tel:{{business_phone}}{{/business_phone}}{{^business_phone}}#contact{{/business_phone}}">{{#ctaCopy}}{{ctaCopy}}{{/ctaCopy}}{{^ctaCopy}}Get a free quote{{/ctaCopy}}</a>
     </div>
   </header>
 
@@ -41,7 +41,7 @@
       <div class="eyebrow">{{industry}} &middot; {{city}}{{#state}}, {{state}}{{/state}}</div>
       <h1>{{headline}}</h1>
       <p>{{subhead}}</p>
-      <a class="btn" href="#contact">{{ctaCopy}}</a>
+      <a class="btn" href="#contact">{{#ctaCopy}}{{ctaCopy}}{{/ctaCopy}}{{^ctaCopy}}Get a free quote{{/ctaCopy}}</a>
       {{#google_rating}}<div class="rating">&#9733; {{google_rating}} {{#review_count}}({{review_count}} reviews){{/review_count}}</div>{{/google_rating}}
     </div>
   </section>
@@ -70,7 +70,7 @@
   {{#service_area.0}}
   <section><div class="wrap section-pad area">
     <h2>Service area</h2>
-    <p>Proudly serving {{#service_area}}{{.}} &middot; {{/service_area}}and surrounding areas.</p>
+    <p>Proudly serving {{business_name}}'s neighbors across {{#service_area}}{{.}}, {{/service_area}}and the surrounding area.</p>
   </div></section>
   {{/service_area.0}}
 
@@ -78,7 +78,7 @@
     <h2>Get in touch</h2>
     {{#business_phone}}<p>Call us: <a href="tel:{{business_phone}}">{{business_phone}}</a></p>{{/business_phone}}
     {{#business_address}}<p style="color:#4B5563;">{{business_address}}</p>{{/business_address}}
-    <a class="btn" href="{{#business_phone}}tel:{{business_phone}}{{/business_phone}}{{^business_phone}}#{{/business_phone}}">{{ctaCopy}}</a>
+    <a class="btn" href="{{#business_phone}}tel:{{business_phone}}{{/business_phone}}{{^business_phone}}#{{/business_phone}}">{{#ctaCopy}}{{ctaCopy}}{{/ctaCopy}}{{^ctaCopy}}Get a free quote{{/ctaCopy}}</a>
   </div></section>
 
   <footer>&copy; {{business_name}} &middot; {{city}}{{#state}}, {{state}}{{/state}}</footer>

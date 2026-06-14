@@ -23,6 +23,8 @@ Templates are filled with a merged context object containing:
 
 All of the above are available during render. Templates must not leave any `{{ }}` tokens unresolved.
 
+Placeholders fall into two groups — **lead input** (business_name, industry, city, state, business_phone, services, service_area, top_reviews, google_rating, review_count, logo_url, brand_color, hours) and **AI-generated copy** merged in at render time (headline, subhead, about, serviceBlurbs, ctaCopy, seoTitle, seoDescription, meta_title, meta_description). `manifest.requires` lists only the lead-input fields that must be supplied.
+
 ## Reserved hook comments
 
 Every template must include the following HTML comment placeholders in the output, so the serving app can inject dynamic features without re-rendering:
