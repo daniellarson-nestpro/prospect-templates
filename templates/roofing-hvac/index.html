@@ -54,7 +54,7 @@
   <section><div class="wrap section-pad">
     <h2>What we do</h2>
     <div class="grid">
-      {{#services}}<div class="card"><div class="bar"></div><h3>{{name}}</h3><p style="color:#4B5563;font-size:14px;">{{description}}</p></div>{{/services}}
+      {{#services}}<div class="card"><div class="bar"></div><h3>{{name}}</h3><p style="color:#4B5563;font-size:14px;">{{#blurb}}{{blurb}}{{/blurb}}{{^blurb}}{{description}}{{/blurb}}</p></div>{{/services}}
     </div>
   </div></section>
 
