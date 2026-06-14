@@ -1,0 +1,10 @@
+[
+  {
+    "id": "roofing-hvac",
+    "name": "Roofing / HVAC",
+    "industry": "home-services",
+    "description": "Single-page home-services demo: hero, services, why-us, service area, reviews, contact.",
+    "preview": "templates/roofing-hvac/preview.png",
+    "requires": ["business_name", "industry", "city", "services"]
+  }
+]
